@@ -1,0 +1,139 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #fdfdfd;
+  color: #333333;
+  line-height: 1.6;
+}
+
+
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+header .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: pink;
+}
+header nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+header nav a:hover {
+  color:pink;
+}
+
+
+.banner {
+  background: linear-gradient(120deg, #f39c12, #e67e22);
+  height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+.banner h1 {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+.banner h1 span {
+  color: #2c3e50;
+}
+.banner p {
+  font-size: 1.2em;
+  margin-bottom: 25px;
+}
+.btn {
+  display: inline-block;
+  background: #2c3e50;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+}
+.btn:hover {
+  background: #1a252f;
+}
+
+
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.section h2 {
+  font-size: 2.2em;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+
+.about-box {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.profile-photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #f31295;
+}
+
+
+.skills-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+.skill-card {
+  background: #f4f4f4;
+  padding: 20px 30px;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+  font-weight: bold;
+  color: #22e6d6;
+  transition: transform 0.3s;
+}
+.skill-card:hover {
+  transform: scale(1.05);
+}
+
+
+.contact p {
+  font-size: 1.1em;
+  margin: 8px 0;
+}
+
+
+footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
